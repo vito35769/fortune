@@ -37,7 +37,7 @@ id -g
 | 變數 | 如何填寫 |
 | --- | --- |
 | FORTUNE_IMAGE | 把 `ghcr.io/your-org/fortune` 的 `your-org` 改成發布者的小寫 GitHub 帳號或組織名稱，不含標籤 |
-| FORTUNE_VERSION | 已發布的版本標籤，例如 `v1.2.2` |
+| FORTUNE_VERSION | 已發布的版本標籤，例如 `v1.2.3` |
 | FORTUNE_UID、FORTUNE_GID | Linux 上依序填入剛才兩個指令的結果，需能寫入 reports |
 | FORTUNE_BIND、FORTUNE_PORT | 預設 `127.0.0.1` 和 `8787`。網頁與 API 免登入，請保留本機綁定 |
 
@@ -227,7 +227,7 @@ astrology 解讀層是 MIT、tools 是 AGPL。不能把此集合統一稱為 MIT
 
 完整安裝後執行 `./start.sh check`。分享前另外確認沒有個人檔案、作者或帳號資訊，`python3 scripts/privacy_check.py` 只做規則比對。個人 profile、報告及依賴都不應提交。
 
-GitHub Actions 在推送與 PR 執行完整測試，再建置和試跑網頁及計算引擎映像。發布前同步更新 VERSION、env.example、web/package.json 和鎖檔。推送對應版本標籤（例如 `v1.2.2`）後，工作流程才會使用 GITHUB_TOKEN 將映像推到 `ghcr.io/<owner>/fortune:v1.2.2` 與 `ghcr.io/<owner>/fortune-engine:v1.2.2`。請先確認套件寫入權限、套件可見性及分享對象。映像目前採 GitHub Linux runner 的 amd64 架構。
+GitHub Actions 在推送與 PR 執行完整測試，再建置和試跑網頁及計算引擎映像。發布前同步更新 VERSION、env.example、web/package.json 和鎖檔。推送對應版本標籤（例如 `v1.2.3`）後，工作流程才會使用 GITHUB_TOKEN 將映像推到 `ghcr.io/<owner>/fortune:v1.2.3` 與 `ghcr.io/<owner>/fortune-engine:v1.2.3`。請先確認套件寫入權限、套件可見性及分享對象。映像目前採 GitHub Linux runner 的 amd64 架構。
 
 版號見 [VERSION](VERSION) 和 [CHANGELOG](CHANGELOG.md)。
 

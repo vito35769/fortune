@@ -16,3 +16,13 @@ web/public/assets/scenes/
 
 # Rebuildable local development index
 .codegraph/
+
+# Local deployment, private settings and runtime data
+.public-candidate/
+profile.json
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+docs/images/fortune-home.jpg

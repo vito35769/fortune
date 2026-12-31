@@ -60,6 +60,31 @@ export default function App() {
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [paused, setPaused] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [requestedScenes, setRequestedScenes] = useState<number[]>([0]);
+  const [scenic, setScenic] = useState(false);
+  const [idle, setIdle] = useState(false);
+  useEffect(() => {
+    if (!scenic) { setIdle(false); return; }
+    let timer: number;
+    function reveal() {
+      setIdle(false);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => setIdle(true), 3600);
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') setScenic(false);
+      reveal();
+    }
+    reveal();
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('pointermove', reveal);
+    window.addEventListener('pointerdown', reveal);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('pointermove', reveal);
+      window.removeEventListener('pointerdown', reveal);
+    };
+  }, [scenic]);
   const [visitedScenes, setVisitedScenes] = useState<number[]>([0]);
   const [videoReady, setVideoReady] = useState<boolean[]>([false, false, false, false]);
   const [mobileMedia] = useState(() => window.matchMedia('(max-width: 767px)').matches || Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData));
@@ -168,7 +193,7 @@ export default function App() {
   }, [activeVideo, panel]);
   function openToday() { setDate(today()); openPanel('reading', 'day'); }
 
-  return <main className={`cinema relative isolate h-dvh w-full overflow-hidden bg-black text-white ${page !== 'home' ? 'daily-page' : ''} ${page === 'week' ? 'scene-light' : ''} ${paused ? 'motion-paused' : ''}`}>
+  return <main className={`cinema ${scenic ? 'scenic' : ''} relative isolate h-dvh w-full overflow-hidden bg-black text-white ${page !== 'home' ? 'daily-page' : ''} ${page === 'week' ? 'scene-light' : ''} ${paused ? 'motion-paused' : ''}`}>
     <div className="scenery absolute inset-0" aria-hidden="true">
       {chapters.map((chapter, index) => <div key={chapter}
         className={`landscape-fallback scene-layer scene-${index} ${index === activeVideo ? 'is-active' : ''}`}>
@@ -272,6 +297,13 @@ export default function App() {
       </footer>
     </div>
 
+    <div id="focusbar" className={idle ? 'idle' : ''}>
+      {scenic && ['首頁','日運','週運','月運'].map((label,i) =>
+        <button type="button" key={label} className={activeVideo===i?'active':''}
+          aria-pressed={activeVideo===i} onClick={()=>selectChapter(i)}>{label}</button>)}
+      {scenic && <button type="button" onClick={()=>setPaused(value=>!value)}>{paused?'播放':'暫停'}</button>}
+      <button type="button" onClick={()=>setScenic(value=>!value)}>{scenic?'回到頁面':'只看風景'}</button>
+    </div>
     <dialog ref={dialog} className={`reading-dialog ${panel === 'menu' ? 'menu-dialog' : ''} ${panel === 'history' || panel === 'about' || panel === 'settings' ? 'cinematic-dialog' : ''} ${panel === 'about' || panel === 'settings' ? 'perspective-dialog' : ''}`} onCancel={() => setPanel(null)} onClick={event => { if (event.target === event.currentTarget) setPanel(null); }} aria-labelledby="dialog-title">
       <div className="dialog-surface">
         <div className="dialog-topline"><span className="dialog-brand">Fortune / <span>{panel === 'menu' ? 'Explore' : panel === 'history' ? 'Your journal' : panel === 'about' ? 'A gentle reminder' : panel === 'settings' ? 'Settings' : 'Your reading'}</span></span><button className="icon-button" onClick={() => setPanel(null)} aria-label="關閉"><X size={21} /></button></div>
