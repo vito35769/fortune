@@ -16,7 +16,7 @@ from serve import handler_for
 
 class ReportStoreTests(unittest.TestCase):
     def write_report(self, root, revision='a', kind='day', start='2026-09-22', end='2026-09-22', created='2026-09-21T12:00:00+00:00'):
-        path = root / 'cache' / revision / f'{kind}-{start}.json'
+        path = root / 'reports' / store.PERIOD_DIR[kind] / revision / f'{kind}-{start}.json'
         path.parent.mkdir(parents=True, exist_ok=True)
         value = dict(revision=revision, kind=kind, start=start, end=end,
                      created_at=created, markdown='總體：合成測試\n財運：保持節奏')
@@ -30,6 +30,7 @@ class ReportStoreTests(unittest.TestCase):
             self.write_report(root, kind='month', start='2026-09-01', end='2026-09-30')
             self.write_report(root, revision='b', created='2026-09-22T12:00:00+00:00')
             db = store.connect(root)
+            self.assertTrue((root / 'cache/fortune.sqlite3').is_file())
             try:
                 self.assertEqual(store.sync(db, root), {'imported': 3, 'errors': 0})
                 self.assertEqual(store.sync(db, root)['imported'], 0)
@@ -108,7 +109,7 @@ class ReportStoreTests(unittest.TestCase):
                 self.write_report(root)
                 with get('/api/reports?date=2026-09-22') as response:
                     self.assertEqual(len(json.load(response)['reports']), 1)
-                for path, status in [('/assets/%2e%2e/index.html', 404), ('/assets/escape.js', 404), ('/src/App.tsx', 404), ('/private/profile.json', 404), ('/../reports/fortune.sqlite3', 404), ('/api/reports?date=bad', 400)]:
+                for path, status in [('/assets/%2e%2e/index.html', 404), ('/assets/escape.js', 404), ('/src/App.tsx', 404), ('/data/profiles/me.json', 404), ('/data/cache/fortune.sqlite3', 404), ('/private/profile.json', 404), ('/../reports/fortune.sqlite3', 404), ('/api/reports?date=bad', 400)]:
                     with self.assertRaises(HTTPError) as exc:
                         get(path)
                     self.assertEqual(exc.exception.code, status)

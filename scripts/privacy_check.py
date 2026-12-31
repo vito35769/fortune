@@ -12,7 +12,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = {
     '.git', '.codegraph', '.cache', '.venv', '.venv-astro', 'node_modules',
-    'private', 'reports', 'vendor', '__pycache__', '.public-candidate',
+    'data', 'private', 'reports', 'vendor', '__pycache__', '.public-candidate',
 }
 RULES = {
     'email': r'(?<![\w.+-])[\w.+-]+@[\w-]+(?:\.[\w-]+)+',

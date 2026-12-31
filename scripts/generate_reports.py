@@ -115,8 +115,9 @@ def main():
     parser.add_argument('--date', type=date.fromisoformat)
     parser.add_argument('--draft-only', action='store_true')
     args = parser.parse_args()
-    directory = ROOT/'reports'
-    directory.mkdir(exist_ok=True, mode=0o700)
+    data = ROOT/'data'
+    directory = data/'runtime'
+    directory.mkdir(parents=True, exist_ok=True, mode=0o700)
     lock = (directory/'generation.lock').open('a')
     try:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -124,12 +125,12 @@ def main():
         print('Another generation is running; skipped.')
         return
     target = args.date or (datetime.now(ZoneInfo('Asia/Taipei')).date()+timedelta(days=1))
-    profile = json.loads((ROOT/'private/profile.json').read_text())
-    config = json.loads((ROOT/'private/generation.json').read_text())
+    profile = json.loads((data/'profiles/me.json').read_text())
+    config = json.loads((data/'profiles/generation.json').read_text())
     prompt_base = (ROOT/'docs/generation-prompt.txt').read_text()
     revision = cache.fingerprint(ROOT)
     items = cache.plan(target, revision)
-    missing = [i for i in items if cache.read_cached(directory/'cache', i) is None]
+    missing = [i for i in items if cache.read_cached(data/'reports', i) is None]
     if not missing:
         print('All periods cached; no model call.')
         return
@@ -173,16 +174,12 @@ def main():
     if cache.fingerprint(ROOT) != revision:
         raise RuntimeError('Inputs changed during generation; draft retained, not published')
     if not args.draft_only:
-        archive = directory/'cache'/revision
-        archive.parent.mkdir(exist_ok=True,mode=0o700)
-        staged = run/'validated'/revision
-        if not archive.exists():
-            staged.rename(archive)
-        else:
-            for file in staged.glob('*.json'):
-                os.link(file,archive/file.name)
-        with connect(directory) as db:
-            sync(db,directory)
+        for item in missing:
+            target_file = data/'reports'/item['key']
+            target_file.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+            os.link(run/'validated'/item['key'], target_file)
+        with connect(data) as db:
+            sync(db, data)
     status = dict(target=str(target),revision=revision,model=config['model'],effort=config['effort'],generated=[i['kind'] for i in missing],
                   published=not args.draft_only,seconds=round(time.monotonic()-started,2),run=str(run))
     (run/'status.json').write_text(json.dumps(status,indent=2))

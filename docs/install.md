@@ -6,7 +6,7 @@
 
 - `engine-init` 以非 root 帳號執行，退出碼 0 表示完成。失敗時查看 `docker compose logs engine-init`，修復連線後再啟動。遇到校驗錯誤先查明來源，請勿跳過驗證。
 - `engine` 沒有對外連接埠與網路，僅以唯讀模式掛載版本專屬的 sources 和 astro volumes。重啟時沿用已驗證的來源及依賴。升級會建立新快取，切回舊版可重用。避免使用 down -v 刪除快取。
-- `fortune` 只讀取及索引 reports。計算引擎不掛載出生設定和報告，助理解讀與選用的報告排程需另行配置。使用外部助理時請留意對話隱私。
+- `fortune` 只讀取及索引 data/reports。計算引擎不掛載出生設定和報告，助理解讀與選用的報告排程需另行配置。使用外部助理時請留意對話隱私。
 
 ## 在本機使用 Fortune
 
@@ -39,8 +39,8 @@ python3 scripts/run.py tarot --spread single --seed 42
 需要記住偏好時，首次執行下列指令。若檔案已存在，保留原有內容。
 
 ```bash
-mkdir -p -m 700 private
-(umask 077 && set -C && cat profile.example.json > private/profile.json)
+mkdir -p -m 700 data data/profiles
+(umask 077 && set -C && cat profile.example.json > data/profiles/me.json)
 ```
 
-只編輯 `private/profile.json`，不要把個人資料填進[公開範本](../profile.example.json)。未知欄位保留 `null`，時間不確定時保留 `unknown`。預設不自動使用個人資料。設定與報告雖已排除在 Git 外，仍以明文留在本機。
+只編輯 `data/profiles/me.json`，不要把個人資料填進[公開範本](../profile.example.json)。未知欄位保留 `null`，時間不確定時保留 `unknown`。預設不自動使用個人資料。設定與報告雖已排除在 Git 外，仍以明文留在本機。

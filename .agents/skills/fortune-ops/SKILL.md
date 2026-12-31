@@ -53,10 +53,10 @@ metadata:
 
 ## §3 Runtime 與故障定位
 
-- reports/cache 的 JSON 是保存原件；reports/fortune.sqlite3 是可重建展示資料庫。
+- data/reports 的 JSON 是保存原件；data/cache/fortune.sqlite3 是可重建展示資料庫。
   排程生成與 HTTP 展示是兩條路徑；health 成功不代表報告已生成或 profile 已更新。
 - 同版本／類型／起日只匯入一次；舊報告不要原地修改，依排程規格另存新版本。
-- 容器只掛載 reports 到 /data，不掛載 private 或 vendor；不自動清除持久報告與 profile。
+- 網頁容器只掛載 data/reports（唯讀）及 data/cache（可寫），不掛載個人設定或執行紀錄；不自動清除持久報告與 profile。
 - `./start.sh` 預設只驗證；`./start.sh up` 明確啟動目前 Compose 服務，限時檢查容器 health。
   這會影響既有 8787 服務，agent 只在使用者授權啟動／部署時執行。
 - 容器標準輸出用 `docker compose logs --tail 30` 查看；Compose local driver 控制輪替，無額外 host log 目錄。

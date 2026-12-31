@@ -1,5 +1,5 @@
 from datetime import date
-import importlib.util
+import sys
 from pathlib import Path
 import tempfile
 import unittest
@@ -7,9 +7,8 @@ from unittest.mock import patch
 import io
 import json
 
-spec = importlib.util.spec_from_file_location('report_cache', Path(__file__).resolve().parents[1] / 'scripts/report_cache.py')
-cache = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(cache)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import report_cache as cache
 
 
 class ReportCacheTests(unittest.TestCase):
@@ -57,7 +56,7 @@ class StructuredSaveTests(unittest.TestCase):
             with patch.object(cache, 'ROOT', root), patch.object(cache, 'fingerprint', return_value='synthetic'), patch('sys.argv', args):
                 with patch('sys.stdin', io.StringIO(json.dumps(payload))):
                     cache.main()
-                saved = json.loads((root / 'reports/cache/synthetic/day-2026-09-22.json').read_text())
+                saved = json.loads((root / 'data/reports/daily/synthetic/day-2026-09-22.json').read_text())
                 self.assertEqual(saved['sections'], payload['sections'])
                 payload['sections'].pop('總體')
                 with patch('sys.stdin', io.StringIO(json.dumps(payload))), self.assertRaises(ValueError):
@@ -71,5 +70,5 @@ class StructuredSaveTests(unittest.TestCase):
             args = ['report_cache.py', 'save', '--format', 'json', '--date', '2030-01-01', '--kind', 'day']
             with patch.object(cache, 'ROOT', root), patch.object(cache, 'fingerprint', return_value='synthetic'), patch('sys.argv', args), patch('sys.stdin', io.StringIO(json.dumps(payload))):
                 cache.main()
-            saved = json.loads((root / 'reports/cache/synthetic/day-2030-01-01.json').read_text())
+            saved = json.loads((root / 'data/reports/daily/synthetic/day-2030-01-01.json').read_text())
             self.assertEqual(saved['sections'], payload['sections'])

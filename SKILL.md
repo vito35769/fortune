@@ -30,7 +30,7 @@ description: 統合八字、紫微斗數、塔羅與西洋占星的本地運勢 
 
 ## 個人設定與套件邊界
 
-- private/profile.json 是選用的本機個資與偏好，依明確授權使用；
+- data/profiles/me.json 是選用的本機個資與偏好，依明確授權使用；
   沒有 config 仍能使用本 skill，缺少排盤資料再收集必要欄位。
 - 固定輸出格式是本 skill 的預設，不依賴任何特定使用者或 preferences 欄位。
   config 可覆寫偏好，當次明確要求優先。

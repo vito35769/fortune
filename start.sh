@@ -10,7 +10,7 @@ if [[ "$action" == up ]]; then
   export FORTUNE_UID=${FORTUNE_UID:-$(id -u)}
   export FORTUNE_GID=${FORTUNE_GID:-$(id -g)}
   docker compose config --quiet
-  mkdir -p -m 700 reports
+  mkdir -p -m 700 data data/reports data/cache
   docker compose pull
   exec docker compose up -d --no-build --wait --wait-timeout 600
 fi

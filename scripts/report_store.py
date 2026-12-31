@@ -6,7 +6,8 @@ from pathlib import Path
 import re
 import sqlite3
 
-KINDS = ('day', 'week', 'month')
+PERIOD_DIR = {'day': 'daily', 'week': 'weekly', 'month': 'monthly'}
+KINDS = tuple(PERIOD_DIR)
 LABELS = ('總體', '工作／學業', '財運', '愛情', '人際', '注意事項', '幸運色')
 REPORT_LABELS = (*LABELS, '幸運香氣')
 ALIASES = {'整體': '總體', '整體運勢': '總體', '總體運勢': '總體',
@@ -56,7 +57,7 @@ def validate(value):
 
 
 def connect(directory):
-    directory = Path(directory)
+    directory = Path(directory) / 'cache'
     directory.mkdir(parents=True, exist_ok=True, mode=0o700)
     path = directory / 'fortune.sqlite3'
     db = sqlite3.connect(path, timeout=10)
@@ -75,11 +76,13 @@ def sync(db, directory):
     """Validate each archive independently; failed files never replace good records."""
     imported, errors = 0, 0
     with db:
-        for path in sorted((Path(directory) / 'cache').glob('*/*.json')):
+        for path in sorted((Path(directory) / 'reports').glob('*/*/*.json')):
             try:
-                if path.is_symlink() or path.parent.is_symlink():
+                if any(p.is_symlink() for p in (path, path.parent, path.parent.parent)):
                     raise ValueError('Symlink archive rejected')
                 value = validate(json.loads(path.read_text(encoding='utf-8')))
+                if path.parent.parent.name != PERIOD_DIR[value['kind']]:
+                    raise ValueError('Archive period directory mismatch')
                 if path.parent.name != value['revision'] or path.name != f"{value['kind']}-{value['start']}.json":
                     raise ValueError('Archive metadata mismatch')
                 sections = value.get('sections') or sections_from_markdown(value['markdown'])

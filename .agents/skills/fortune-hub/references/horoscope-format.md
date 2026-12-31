@@ -10,7 +10,7 @@
 
 ## 資料與路由
 
-- 若 private/profile.json 存在且 preferences.horoscope.auto_use_profile 為 true，
+- 若 data/profiles/me.json 存在且 preferences.horoscope.auto_use_profile 為 true，
   可在使用者詢問自己的運勢時讀取它，不重問已提供的生日。
   此路徑相對 repo 根目錄；不將個資複製到 skill、README 或 Git。
 - 詢問其他人的運勢時不能默用目前 profile。缺檔、多人或身份有歧義才確認。

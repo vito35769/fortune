@@ -35,8 +35,14 @@ services:
       - "${FORTUNE_BIND:-127.0.0.1}:${FORTUNE_PORT:-8787}:8787"
     volumes:
       - type: bind
-        source: ./reports
-        target: /data
+        source: ./data/reports
+        target: /data/reports
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/cache
+        target: /data/cache
         bind:
           create_host_path: false
     logging:

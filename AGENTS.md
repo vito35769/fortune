@@ -32,7 +32,7 @@ Reading fortunes still starts at root SKILL.md.
 - Use `scripts/run.py` for supported calculation commands. Never use a cloud fallback,
   online geocoder, remote card image, external agent CLI, or upload birth data automatically.
 - When the user asks about a person, first look for their existing information under
-  `private/` (especially `private/people/`) before asking them to provide it again.
+  `data/profiles/` (especially `data/profiles/people/`) before asking them to provide it again.
   Use local aliases in answers and avoid repeating birth details unnecessarily.
 - For each divination question about a specific person, relationship, or time period,
   inspect the relevant chart or draw before answering; do not rely only on earlier chat
@@ -46,8 +46,8 @@ Reading fortunes still starts at root SKILL.md.
   When asked to compare or choose, give a clear best-supported pick or conditional
   ranking and explain the decisive chart features. Be direct and avoid repetitive
   caveats, while still identifying material missing inputs and time-dependent results.
-- Do not include names, birth records, personal questions, or reports in Git. Use `private/`
-  and `reports/` only if the user requests saving. They are ignored, not encrypted.
+- Do not include names, birth records, personal questions, or reports in Git. Use `data/profiles/`
+  and `data/reports/` only if the user requests saving. They are ignored, not encrypted.
 - Upstream content is retained locally and ignored by Git because licenses differ.
   Do not describe the whole collection as MIT or approved for commercial redistribution.
 - Updating `sources.lock.json` requires a fresh review of changes, including instruction files.

@@ -19,6 +19,10 @@ class PrivacyTests(unittest.TestCase):
         root.start()
         self.addCleanup(root.stop)
 
+    def test_data_tree_is_private(self):
+        for path in ('data/profiles/me.json', 'data/reports/daily/a/file.json', 'data/runtime/logs/a'):
+            self.assertTrue(privacy.forbidden(Path(path)))
+
     def test_replaced_screenshot_is_blocked(self):
         path = Path('docs/images/fortune-home.jpg')
         (self.root / path).parent.mkdir(parents=True)

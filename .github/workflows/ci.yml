@@ -55,7 +55,7 @@ jobs:
       - name: Test dashboard without personal data
         run: |
           export FORTUNE_UID=$(id -u) FORTUNE_GID=$(id -g)
-          mkdir -m 700 reports
+          mkdir -p -m 700 data data/reports data/cache
           trap 'docker compose down' EXIT
           docker compose up -d --no-build --pull never --wait --wait-timeout 600
           docker compose exec -T engine python scripts/run.py tarot --spread single --seed 42

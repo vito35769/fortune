@@ -15,4 +15,4 @@ WORKDIR /app
 COPY scripts/serve.py scripts/report_store.py /app/scripts/
 COPY --from=frontend /build/dist /app/web/dist
 EXPOSE 8787
-CMD ["python", "scripts/serve.py", "--reports", "/data", "--port", "8787"]
+CMD ["python", "scripts/serve.py", "--data", "/data", "--port", "8787"]

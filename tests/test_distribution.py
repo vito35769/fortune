@@ -47,3 +47,9 @@ class DistributionTests(unittest.TestCase):
         self.assertIn('astro:/app/.venv-astro:ro', engine)
         self.assertNotIn('reports', engine)
         self.assertNotIn('private', engine)
+
+    def test_web_mounts_only_archives_and_index(self):
+        web = (ROOT / 'compose.yaml').read_text().split('  fortune:\n', 1)[1]
+        self.assertEqual(re.findall(r'source: (.*)', web), ['./data/reports', './data/cache'])
+        self.assertIn('target: /data/reports\n        read_only: true', web)
+        self.assertIn('target: /data/cache', web)

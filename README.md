@@ -20,7 +20,7 @@
 | --- | --- |
 | 抽一張牌、排盤或問本週運勢 | 讓支援 Skill 的助理讀取 [SKILL.md](SKILL.md)，計算在本機執行 |
 | 閱讀已保存的報告 | 打開展示頁，用左右鍵在首頁、日、週、月之間切換 |
-| 保存自己的閱讀紀錄 | 將報告放在 `reports/`，個人設定另存於 `private/`。兩者都不進 Git，也沒有加密 |
+| 保存自己的閱讀紀錄 | 將報告放在 `data/reports/`，個人設定另存於 `data/profiles/`。兩者都不進 Git，也沒有加密 |
 
 ## Docker 快速啟動
 
@@ -37,14 +37,14 @@ id -g
 | 變數 | 如何填寫 |
 | --- | --- |
 | FORTUNE_IMAGE | 把 `ghcr.io/your-org/fortune` 的 `your-org` 改成發布者的小寫 GitHub 帳號或組織名稱，不含標籤 |
-| FORTUNE_VERSION | 已發布的版本標籤，例如 `v1.2.3` |
-| FORTUNE_UID、FORTUNE_GID | Linux 上依序填入剛才兩個指令的結果，需能寫入 reports |
+| FORTUNE_VERSION | 已發布的版本標籤，例如 `v1.2.4` |
+| FORTUNE_UID、FORTUNE_GID | Linux 上依序填入剛才兩個指令的結果，需能寫入 data/cache |
 | FORTUNE_BIND、FORTUNE_PORT | 預設 `127.0.0.1` 和 `8787`。網頁與 API 免登入，請保留本機綁定 |
 
 儲存後，在同一目錄啟動。映像必須先由維護者發布到 GHCR。私人套件另需有讀取權限並完成 `docker login ghcr.io`。
 
 ```bash
-mkdir -p -m 700 reports
+mkdir -p -m 700 data data/reports data/cache
 docker compose pull
 docker compose up -d --no-build --wait --wait-timeout 600
 docker compose exec -T engine python scripts/run.py tarot --spread single
@@ -56,7 +56,19 @@ docker compose exec -T engine python scripts/run.py tarot --spread single
 
 開啟 [Fortune](http://127.0.0.1:8787)。更新時改寫 `.env` 的版本，再執行同一組指令。用 `docker compose down` 停止服務，主機上的報告會保留。
 
-**初次開啟沒有運勢是正常的。** 網頁只展示已保存的資料，抽牌不會自動寫入報告。請在同一目錄用 Skill 依[報告格式](docs/scheduled-readings.md)產生並保存報告，或將已有的報告 JSON 按原目錄結構放到 `reports/cache/`。首次查詢會建立 `reports/fortune.sqlite3`。網頁容器只掛載 `reports/`，請勿把出生設定放進去。
+**初次開啟沒有運勢是正常的。** 網頁只展示已保存的資料，抽牌不會自動寫入報告。請在同一目錄用 Skill 依[報告格式](docs/scheduled-readings.md)產生並保存報告，或將已有的報告 JSON 按下表的期間與版本目錄放到 `data/reports/`。首次查詢會建立 `data/cache/fortune.sqlite3`。網頁容器唯讀掛載 `data/reports/`，只能寫入 `data/cache/`。
+
+### 本機資料目錄
+
+備份時保留整個 `data/`。個人資料與報告以明文保存，Git 忽略此目錄。
+
+| 位置 | 用途 |
+| --- | --- |
+| `data/profiles/me.json`、`data/profiles/people/` | 個人設定與其他人物資料 |
+| `data/profiles/generation.json` | 排程設定 |
+| `data/reports/{daily,weekly,monthly}/<revision>/` | 正式報告 JSON，依期間與版本分類 |
+| `data/cache/fortune.sqlite3` | 可從正式報告重建的索引 |
+| `data/runtime/` | 草稿、日誌與生成紀錄，僅留在主機 |
 
 ## 選用本機安裝
 
@@ -72,8 +84,8 @@ python3 scripts/run.py tarot --spread three
 個人設定是選填的。需要沿用設定時才建立本機檔案，填寫範本中已知的欄位。
 
 ```bash
-mkdir -p -m 700 private
-(umask 077 && set -C && cat profile.example.json > private/profile.json)
+mkdir -p -m 700 data data/profiles
+(umask 077 && set -C && cat profile.example.json > data/profiles/me.json)
 ```
 
 ## 車窗動畫
@@ -175,7 +187,7 @@ shell 拼接舊工具與會啟動外部 AI 的測試，所以不直接啟用原�
 
 本地計算不等於 AI 對話完全離線：聊天仍依目前模型服務的資料處理方式運作。
 CLI 引數可能出現在程序列表／命令紀錄；預設不保存報告。
-使用者要求保存時放 `private/` 或 `reports/`，這些目錄被 Git 忽略但未加密。
+使用者要求保存時放 `data/profiles/` 或 `data/reports/`，這些目錄被 Git 忽略但未加密。
 
 三套原始 repo 留在被忽略的 `vendor/`，保留各自授權：
 fortune-skill 是 PolyForm Noncommercial，內嵌舊程式另有未明授權；
@@ -185,9 +197,9 @@ astrology 解讀層是 MIT、tools 是 AGPL。不能把此集合統一稱為 MIT
 
 ## 個人 config
 
-個人設定可放在 `private/profile.json`，不進 Git；這是未加密 JSON，
+個人設定可放在 `data/profiles/me.json`，不進 Git；這是未加密 JSON，
 不是隔離或加密資料庫。初始範本留空，不含推測的個資；目錄權限 700、檔案 600。
-可在對話中說「讀取 private/profile.json 幫我排盤」。若已啟用下方個人運勢偏好，
+可在對話中說「讀取 data/profiles/me.json 幫我排盤」。若已啟用下方個人運勢偏好，
 詢問自己的運勢時會直接沿用 profile，不重問生日。
 目前 CLI 沒有 `--config` 選項，由 agent 讀取、確認必要資料後轉成既有參數。
 
@@ -227,7 +239,7 @@ astrology 解讀層是 MIT、tools 是 AGPL。不能把此集合統一稱為 MIT
 
 完整安裝後執行 `./start.sh check`。分享前另外確認沒有個人檔案、作者或帳號資訊，`python3 scripts/privacy_check.py` 只做規則比對。個人 profile、報告及依賴都不應提交。
 
-GitHub Actions 在推送與 PR 執行完整測試，再建置和試跑網頁及計算引擎映像。發布前同步更新 VERSION、env.example、web/package.json 和鎖檔。推送對應版本標籤（例如 `v1.2.3`）後，工作流程才會使用 GITHUB_TOKEN 將映像推到 `ghcr.io/<owner>/fortune:v1.2.3` 與 `ghcr.io/<owner>/fortune-engine:v1.2.3`。請先確認套件寫入權限、套件可見性及分享對象。映像目前採 GitHub Linux runner 的 amd64 架構。
+GitHub Actions 在推送與 PR 執行完整測試，再建置和試跑網頁及計算引擎映像。發布前同步更新 VERSION、env.example、web/package.json 和鎖檔。推送對應版本標籤（例如 `v1.2.4`）後，工作流程才會使用 GITHUB_TOKEN 將映像推到 `ghcr.io/<owner>/fortune:v1.2.4` 與 `ghcr.io/<owner>/fortune-engine:v1.2.4`。請先確認套件寫入權限、套件可見性及分享對象。映像目前採 GitHub Linux runner 的 amd64 架構。
 
 版號見 [VERSION](VERSION) 和 [CHANGELOG](CHANGELOG.md)。
 

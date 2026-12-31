@@ -11,6 +11,8 @@ import sys
 import tempfile
 from zoneinfo import ZoneInfo
 
+from report_store import PERIOD_DIR
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -24,12 +26,12 @@ def periods(day):
 
 
 def fingerprint(root):
-    paths = [root / 'private/profile.json', root / 'sources.lock.json']
+    paths = [root / 'data/profiles/me.json', root / 'sources.lock.json']
     paths += [root / 'SKILL.md']
     paths += sorted((root / '.agents/skills').rglob('*.md'))
     paths += sorted((root / 'scripts').glob('*.py'))
     paths += [root / 'docs/scheduled-readings.md']
-    paths += [p for p in (root / 'docs/generation-prompt.txt', root / 'private/generation.json') if p.exists()]
+    paths += [p for p in (root / 'docs/generation-prompt.txt', root / 'data/profiles/generation.json') if p.exists()]
     digest = hashlib.sha256()
     for path in paths:
         digest.update(str(path.relative_to(root)).encode())
@@ -41,7 +43,7 @@ def fingerprint(root):
 
 def plan(day, revision):
     return [dict(kind=kind, start=str(start), end=str(end), revision=revision,
-                 key=f'{revision}/{kind}-{start}.json')
+                 key=f'{PERIOD_DIR[kind]}/{revision}/{kind}-{start}.json')
             for kind, start, end in periods(day)]
 
 
@@ -89,7 +91,7 @@ def main():
     cli.add_argument('--format', choices=['markdown', 'json'], default='markdown', help='save input format; JSON requires markdown and eight sections (legacy seven accepted)')
     args = cli.parse_args()
     day = args.date or (datetime.now(ZoneInfo('Asia/Taipei')).date() + timedelta(days=1))
-    directory = ROOT / 'reports/cache'
+    directory = ROOT / 'data/reports'
     items = plan(day, fingerprint(ROOT))
     if args.command == 'save':
         if not args.kind:
