@@ -1,0 +1,18 @@
+vendor/
+.cache/
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+private/
+reports/
+*.log
+.venv-astro/
+
+web/dist/
+web/public/assets/scenes/
+
+# Rebuildable local development index
+.codegraph/

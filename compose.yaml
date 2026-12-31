@@ -1,0 +1,65 @@
+name: fortune-kit
+x-calculator: &calculator
+  image: "${FORTUNE_IMAGE:?Set FORTUNE_IMAGE in .env}-engine:${FORTUNE_VERSION:?Set FORTUNE_VERSION in .env}"
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  engine-init:
+    <<: *calculator
+    command: ["bash", "scripts/engine-init.sh"]
+    volumes:
+      - sources:/app/vendor
+      - astro:/app/.venv-astro
+  engine:
+    <<: *calculator
+    depends_on:
+      engine-init:
+        condition: service_completed_successfully
+    network_mode: none
+    restart: unless-stopped
+    volumes:
+      - sources:/app/vendor:ro
+      - astro:/app/.venv-astro:ro
+    healthcheck:
+      test: ["CMD", "python", "scripts/audit.py", "--check"]
+      interval: 30s
+      timeout: 15s
+      retries: 3
+  fortune:
+    image: "${FORTUNE_IMAGE:?Set FORTUNE_IMAGE in .env}:${FORTUNE_VERSION:?Set FORTUNE_VERSION in .env}"
+    user: "${FORTUNE_UID:-1000}:${FORTUNE_GID:-1000}"
+    ports:
+      - "${FORTUNE_BIND:-127.0.0.1}:${FORTUNE_PORT:-8787}:8787"
+    volumes:
+      - type: bind
+        source: ./reports
+        target: /data
+        bind:
+          create_host_path: false
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "3"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  sources:
+    name: "${COMPOSE_PROJECT_NAME}_sources_${FORTUNE_VERSION}"
+  astro:
+    name: "${COMPOSE_PROJECT_NAME}_astro_${FORTUNE_VERSION}"

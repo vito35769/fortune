@@ -1,0 +1,23 @@
+{
+  "alias": null,
+  "birth": {
+    "calendar": "solar",
+    "date": null,
+    "lunar_leap_month": null,
+    "local_time": null,
+    "time_accuracy": "unknown",
+    "country_or_region": null,
+    "city": null,
+    "timezone": null,
+    "latitude": null,
+    "longitude": null
+  },
+  "chinese_chart_gender": null,
+  "preferences": {
+    "horoscope": {
+      "auto_use_profile": false,
+      "default_system": null,
+      "report_timezone": null
+    }
+  }
+}

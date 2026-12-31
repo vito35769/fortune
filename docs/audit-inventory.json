@@ -1,0 +1,2956 @@
+{
+  "scope": "Pinned upstream files only; hits require human interpretation",
+  "files": [
+    {
+      "path": "vendor/fortune-skill/.github/workflows/verify.yml",
+      "sha256": "dde019e38633aff765cbc3e4561a2f0b74d6aec1619ced0589f518d07ff4e886",
+      "hits": [
+        {
+          "line": 49,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 52,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/.gitignore",
+      "sha256": "162d4713af0af9e92b1b4c992047cf5f60d09689afd5ebc971a9c23e628c62be",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/AGENTS.md",
+      "sha256": "bde8fc494d0940cc0e48cfb1b7ead00e2d5a3966f617f5b37e32bba446787991",
+      "hits": [
+        {
+          "line": 31,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 32,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/CLAUDE.md",
+      "sha256": "355312d5058d6be3cdc30167e0c79bde37e45f1b0ef3dd83d35203c946afdd07",
+      "hits": [
+        {
+          "line": 9,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 10,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/INSTALL.md",
+      "sha256": "6d0c8100f2311e25c7b79d1d2da7f38933c605f13b65dbb67bfcd619499f7dd2",
+      "hits": [
+        {
+          "line": 17,
+          "category": "url"
+        },
+        {
+          "line": 42,
+          "category": "url"
+        },
+        {
+          "line": 44,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 45,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 58,
+          "category": "url"
+        },
+        {
+          "line": 60,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 68,
+          "category": "url"
+        },
+        {
+          "line": 70,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 78,
+          "category": "url"
+        },
+        {
+          "line": 80,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 88,
+          "category": "url"
+        },
+        {
+          "line": 90,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 95,
+          "category": "execution"
+        },
+        {
+          "line": 98,
+          "category": "url"
+        },
+        {
+          "line": 100,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 116,
+          "category": "url"
+        },
+        {
+          "line": 121,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 170,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 171,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 193,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 200,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 215,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 216,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 221,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 230,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/LICENSE",
+      "sha256": "c0db9aa6062098f227621d25fa741e3efb2f58d59b858a58b48183b7ad66f6c9",
+      "hits": [
+        {
+          "line": 3,
+          "category": "url"
+        },
+        {
+          "line": 39,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/README.md",
+      "sha256": "a1a0e61129749101de60bf267ca107f453a4f79bd058ccc01e5a4e6702f290c0",
+      "hits": [
+        {
+          "line": 21,
+          "category": "url"
+        },
+        {
+          "line": 69,
+          "category": "url"
+        },
+        {
+          "line": 70,
+          "category": "url"
+        },
+        {
+          "line": 71,
+          "category": "url"
+        },
+        {
+          "line": 72,
+          "category": "url"
+        },
+        {
+          "line": 78,
+          "category": "url"
+        },
+        {
+          "line": 79,
+          "category": "url"
+        },
+        {
+          "line": 158,
+          "category": "promotion"
+        },
+        {
+          "line": 181,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 182,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 221,
+          "category": "execution"
+        },
+        {
+          "line": 223,
+          "category": "execution"
+        },
+        {
+          "line": 224,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/SKILL.md",
+      "sha256": "c86648713ab7dff61787ffef78bf3063d89972e4790b9df08e5be7c2fec62abf",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/THIRD_PARTY_NOTICES.md",
+      "sha256": "0bd9e1e2b70207834302d54499563d34ce43d250ce1afc1602a7561fdf0b9fc5",
+      "hits": [
+        {
+          "line": 13,
+          "category": "url"
+        },
+        {
+          "line": 14,
+          "category": "url"
+        },
+        {
+          "line": 15,
+          "category": "url"
+        },
+        {
+          "line": 16,
+          "category": "url"
+        },
+        {
+          "line": 17,
+          "category": "url"
+        },
+        {
+          "line": 23,
+          "category": "url"
+        },
+        {
+          "line": 29,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/install.sh",
+      "sha256": "f5419bf066dc72d739b8e0b874cb0158076fbd51244ee313b19b142d42570d90",
+      "hits": [
+        {
+          "line": 63,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 65,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 75,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 76,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 109,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 152,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/package-lock.json",
+      "sha256": "986b2c30840b1b2056fc35caf56debd1dcfa3a1b112290428ca0f4dc67f8ef95",
+      "hits": [
+        {
+          "line": 18,
+          "category": "url"
+        },
+        {
+          "line": 27,
+          "category": "url"
+        },
+        {
+          "line": 33,
+          "category": "url"
+        },
+        {
+          "line": 38,
+          "category": "url"
+        },
+        {
+          "line": 42,
+          "category": "url"
+        },
+        {
+          "line": 46,
+          "category": "url"
+        },
+        {
+          "line": 56,
+          "category": "url"
+        },
+        {
+          "line": 68,
+          "category": "url"
+        },
+        {
+          "line": 74,
+          "category": "url"
+        },
+        {
+          "line": 83,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/package.json",
+      "sha256": "0763aea170250fd743770519916ce2e2f72e2122f714b11187a0ef681f091625",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/bazi-guide.md",
+      "sha256": "cb4bcf6e69c3ec4b7ee28515f55179552d19af83eb3bd991d090728e6efd879c",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/calibration-template.json",
+      "sha256": "1486b68cac6c5221567a5d7bbe6f17abc4ab481d6925695b5633b8b471624e8e",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/classical-rules.json",
+      "sha256": "8ba9fb81a2842d5ff7090e741b34e61aae36011eccc5f55d3826174b491bd532",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/classical-texts.md",
+      "sha256": "43094d2069567a37757fd6c6d8927c3936d446ba2f28378dd1a1387a9768026b",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/dayun-rules.md",
+      "sha256": "70e35df806e7d6ede9e3ab6524bd2088d3ce9ac8a8e8d6177c84abe0e2b03562",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/methodology-framework.json",
+      "sha256": "a3ccc5029534d9f75fa7fade0891249c8e9f902c8048c531686525b0f50b6fc6",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/privacy-policy.json",
+      "sha256": "629f853d2bbeb4390b5d07634595b5c7eb4c43cabf2ae7120c10947aa7b047bc",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/report-templates.json",
+      "sha256": "7a15f595a54bfc78ed6511bca0adc78a406e59be2178683b7fc8ff025970182c",
+      "hits": [
+        {
+          "line": 118,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/references/shichen-table.md",
+      "sha256": "bcddb4c87d179d52ea15740c75edcfa2f99f89aef23bc5068fc88c87b4068768",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/wuxing-tables.md",
+      "sha256": "167982bb7fd5ddc0f3dcfafe6ec377c92fa2d4bd90153b72c89d65888a7d419f",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/references/ziwei-guide.md",
+      "sha256": "fcf6dba901028683eda14cee5a286dd2f4861f72234f1ddb67814982aa21c94c",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/requirements.txt",
+      "sha256": "3639615b1d01ddd924a7fdeec9fe50ff17c3fce25f3d777cf29b8a0ea66020ed",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/bazi-chart.mjs",
+      "sha256": "0fc1f09665976b58f68ea19f03190cf057b0b080bc99c00438bd9617d74315d6",
+      "hits": [
+        {
+          "line": 24,
+          "category": "execution"
+        },
+        {
+          "line": 80,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/bazi-classic.py",
+      "sha256": "063328b9e15fef1ddd1fc7c00add43f0b1393aad016af627ffe96d57aa9f0524",
+      "hits": [
+        {
+          "line": 14,
+          "category": "execution"
+        },
+        {
+          "line": 76,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "calendar",
+        "collections",
+        "datas",
+        "json",
+        "lunar_python",
+        "os",
+        "re",
+        "sizi",
+        "subprocess",
+        "sys",
+        "yue"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/bazi-match.mjs",
+      "sha256": "21f26d195cd5ddab38224af614e8c42ff718fd6a367530986e115ccb7fe34415",
+      "hits": [
+        {
+          "line": 22,
+          "category": "execution"
+        },
+        {
+          "line": 64,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/city-data.mjs",
+      "sha256": "73105ad7320e0d965d15e970fd0b1cb5f587a3c4f9feefec049c2ae2a828f774",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/constants.mjs",
+      "sha256": "0064b61b95f4560df8dd5609877c7fb7a86dd9346c2f2177775d8e7bb51e13c3",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/fortune-report-data.mjs",
+      "sha256": "a0dd768e0081c65037b809c246a5d9b721e1321a3e2d4cd66b11f3b21ff160e4",
+      "hits": [
+        {
+          "line": 12,
+          "category": "execution"
+        },
+        {
+          "line": 62,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/hecan-audit.mjs",
+      "sha256": "e279eed4c94d301b651096986a0aaac2b95e393eb67d1e013f123f00074697ab",
+      "hits": [
+        {
+          "line": 11,
+          "category": "execution"
+        },
+        {
+          "line": 47,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/hecan-summary.mjs",
+      "sha256": "5247d85b8d136c068897f3437ddab5549eff98433d27ee0ebaf614ceef5090d1",
+      "hits": [
+        {
+          "line": 11,
+          "category": "execution"
+        },
+        {
+          "line": 148,
+          "category": "execution"
+        },
+        {
+          "line": 488,
+          "category": "promotion"
+        },
+        {
+          "line": 647,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/methodology-framework.mjs",
+      "sha256": "30ca8ceeff0a077b258415b6bc09f817e8d145e842034ecdd8f76c6817b27978",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/privacy-check.mjs",
+      "sha256": "cd37c591035bc050eacefe8813f05d4f387e12cbb061a163caf8c94bd3a0ebe9",
+      "hits": [
+        {
+          "line": 10,
+          "category": "execution"
+        },
+        {
+          "line": 20,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/report-draft.mjs",
+      "sha256": "37c7a1a23264e5bef29d48c994316df83bc2e8ea5ffccb324f44455b546f03b5",
+      "hits": [
+        {
+          "line": 10,
+          "category": "execution"
+        },
+        {
+          "line": 56,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/report-framework.mjs",
+      "sha256": "2e25399421b6e46b6fb534b4dbe580bdcfc3a0ae831e6c6cc59a8386501419d3",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/report-qa.mjs",
+      "sha256": "0e308b1899582a99ef969891e8cc05ea1abf67e85762d21918f2580130586e53",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/rule-matcher.mjs",
+      "sha256": "36d79fc2cef5562f2aaf01374b1a3de533075a243d8f8752e02b44f518c6fd1b",
+      "hits": [
+        {
+          "line": 10,
+          "category": "execution"
+        },
+        {
+          "line": 435,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/schema-validators.mjs",
+      "sha256": "e28227035530960a5815f67a4c039fb748cacfb55bb6e02796d9ba588e70e43f",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/solar-term-boundary.mjs",
+      "sha256": "ebde26f639a98044199d31f8033da760a1753d09a6f9feb4aa4b7e11c835cb3f",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/time-normalize.mjs",
+      "sha256": "29def409bc1836e9963057d39b5d9322f7558ed2851405973b73c0f214b76d1e",
+      "hits": []
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/verify.mjs",
+      "sha256": "924ecd1ff4ff2af53e0e16324d63909509f87f47e3e1a596c06a254f8effe315",
+      "hits": [
+        {
+          "line": 6,
+          "category": "execution"
+        },
+        {
+          "line": 19,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/scripts/ziwei-chart.mjs",
+      "sha256": "00cf255b1421b6fc628a5f2b82fa2422b24d97aaef7d79c374b247c8460fa975",
+      "hits": [
+        {
+          "line": 12,
+          "category": "execution"
+        },
+        {
+          "line": 68,
+          "category": "execution"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/README.md",
+      "sha256": "ca86e2138e1f9709bec718f06210d0977a2e81ca83916cb03114fd4678791c6a",
+      "hits": [
+        {
+          "line": 8,
+          "category": "promotion"
+        },
+        {
+          "line": 9,
+          "category": "url"
+        },
+        {
+          "line": 9,
+          "category": "promotion"
+        },
+        {
+          "line": 12,
+          "category": "promotion"
+        },
+        {
+          "line": 13,
+          "category": "url"
+        },
+        {
+          "line": 13,
+          "category": "promotion"
+        },
+        {
+          "line": 16,
+          "category": "promotion"
+        },
+        {
+          "line": 22,
+          "category": "url"
+        },
+        {
+          "line": 23,
+          "category": "url"
+        },
+        {
+          "line": 24,
+          "category": "url"
+        },
+        {
+          "line": 25,
+          "category": "url"
+        },
+        {
+          "line": 26,
+          "category": "url"
+        },
+        {
+          "line": 27,
+          "category": "url"
+        },
+        {
+          "line": 28,
+          "category": "url"
+        },
+        {
+          "line": 29,
+          "category": "url"
+        },
+        {
+          "line": 30,
+          "category": "url"
+        },
+        {
+          "line": 31,
+          "category": "url"
+        },
+        {
+          "line": 32,
+          "category": "url"
+        },
+        {
+          "line": 33,
+          "category": "url"
+        },
+        {
+          "line": 34,
+          "category": "url"
+        },
+        {
+          "line": 35,
+          "category": "url"
+        },
+        {
+          "line": 36,
+          "category": "url"
+        },
+        {
+          "line": 37,
+          "category": "url"
+        },
+        {
+          "line": 38,
+          "category": "url"
+        },
+        {
+          "line": 39,
+          "category": "url"
+        },
+        {
+          "line": 40,
+          "category": "url"
+        },
+        {
+          "line": 41,
+          "category": "url"
+        },
+        {
+          "line": 42,
+          "category": "url"
+        },
+        {
+          "line": 43,
+          "category": "url"
+        },
+        {
+          "line": 44,
+          "category": "url"
+        },
+        {
+          "line": 45,
+          "category": "url"
+        },
+        {
+          "line": 46,
+          "category": "url"
+        },
+        {
+          "line": 47,
+          "category": "url"
+        },
+        {
+          "line": 48,
+          "category": "url"
+        },
+        {
+          "line": 56,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 74,
+          "category": "promotion"
+        },
+        {
+          "line": 350,
+          "category": "url"
+        },
+        {
+          "line": 352,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/bazi.py",
+      "sha256": "7bb9b867e0076548ba8fa4211d01e6b16618fe93008effb3b1ea05d65b748da2",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        },
+        {
+          "line": 204,
+          "category": "url"
+        },
+        {
+          "line": 2413,
+          "category": "url"
+        },
+        {
+          "line": 2527,
+          "category": "url"
+        },
+        {
+          "line": 2527,
+          "category": "promotion"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "collections",
+        "colorama",
+        "common",
+        "datas",
+        "datetime",
+        "lunar_python",
+        "pprint",
+        "sizi",
+        "sxtwl",
+        "yue"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/books/zipingzhenquan.md",
+      "sha256": "a0b1954eceb356f629c184a7066099f87185b6ab3e78d2b2e45f6c8c64848adc",
+      "hits": [
+        {
+          "line": 65,
+          "category": "url"
+        },
+        {
+          "line": 76,
+          "category": "url"
+        },
+        {
+          "line": 88,
+          "category": "url"
+        },
+        {
+          "line": 100,
+          "category": "url"
+        },
+        {
+          "line": 118,
+          "category": "url"
+        },
+        {
+          "line": 131,
+          "category": "url"
+        },
+        {
+          "line": 145,
+          "category": "url"
+        },
+        {
+          "line": 158,
+          "category": "url"
+        },
+        {
+          "line": 172,
+          "category": "url"
+        },
+        {
+          "line": 268,
+          "category": "url"
+        },
+        {
+          "line": 283,
+          "category": "url"
+        },
+        {
+          "line": 469,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/books/zipingzhenquanjizhu.md",
+      "sha256": "459f39886fde043673efaf2dc6428ddbf30825ee1f0ceaa3dc19586664542254",
+      "hits": [
+        {
+          "line": 84,
+          "category": "url"
+        },
+        {
+          "line": 84,
+          "category": "promotion"
+        },
+        {
+          "line": 99,
+          "category": "url"
+        },
+        {
+          "line": 99,
+          "category": "promotion"
+        },
+        {
+          "line": 114,
+          "category": "url"
+        },
+        {
+          "line": 114,
+          "category": "promotion"
+        },
+        {
+          "line": 129,
+          "category": "url"
+        },
+        {
+          "line": 129,
+          "category": "promotion"
+        },
+        {
+          "line": 145,
+          "category": "url"
+        },
+        {
+          "line": 145,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/books/穷通宝鉴.md",
+      "sha256": "459f39886fde043673efaf2dc6428ddbf30825ee1f0ceaa3dc19586664542254",
+      "hits": [
+        {
+          "line": 84,
+          "category": "url"
+        },
+        {
+          "line": 84,
+          "category": "promotion"
+        },
+        {
+          "line": 99,
+          "category": "url"
+        },
+        {
+          "line": 99,
+          "category": "promotion"
+        },
+        {
+          "line": 114,
+          "category": "url"
+        },
+        {
+          "line": 114,
+          "category": "promotion"
+        },
+        {
+          "line": 129,
+          "category": "url"
+        },
+        {
+          "line": 129,
+          "category": "promotion"
+        },
+        {
+          "line": 145,
+          "category": "url"
+        },
+        {
+          "line": 145,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/common.py",
+      "sha256": "ea95d9ae3605b8378eeddc4d0b84f9d2e29a3e72d9755dee55b804950588f296",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "bidict",
+        "collections",
+        "datas",
+        "datetime",
+        "ganzhi",
+        "pprint",
+        "sizi"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/convert.py",
+      "sha256": "163ccea23c803edba1fd554c0bf4f7e433968e9ca915aa02d6895a73b542ecd4",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        },
+        {
+          "line": 7,
+          "category": "execution"
+        },
+        {
+          "line": 16,
+          "category": "promotion"
+        },
+        {
+          "line": 23,
+          "category": "execution"
+        },
+        {
+          "line": 25,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "subprocess"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/datas.py",
+      "sha256": "c2b10688e94046902979f8dacc2506c136951e5d1354c92763c9b93041e3436e",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        }
+      ],
+      "imports": [
+        "bidict",
+        "collections",
+        "ganzhi"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/examples/cai.md",
+      "sha256": "b263a29f39d97bd5ce17d2c5d1f4692e95286b9da3ad407fc56a22b2dc8a676f",
+      "hits": [
+        {
+          "line": 48,
+          "category": "url"
+        },
+        {
+          "line": 48,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/examples/examples.md",
+      "sha256": "f4b86ce0b61ab72c4bf132e8789ad7f54237591bad5107d76513a203bb60a094",
+      "hits": [
+        {
+          "line": 1,
+          "category": "url"
+        },
+        {
+          "line": 3,
+          "category": "url"
+        },
+        {
+          "line": 6,
+          "category": "url"
+        },
+        {
+          "line": 8,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/examples/guan.md",
+      "sha256": "be00fd41fc160815e8f132c75e17315bf775dc9fcdbfc2292aec83b011a20126",
+      "hits": [
+        {
+          "line": 43,
+          "category": "url"
+        },
+        {
+          "line": 43,
+          "category": "promotion"
+        },
+        {
+          "line": 76,
+          "category": "url"
+        },
+        {
+          "line": 76,
+          "category": "promotion"
+        },
+        {
+          "line": 109,
+          "category": "url"
+        },
+        {
+          "line": 109,
+          "category": "promotion"
+        },
+        {
+          "line": 141,
+          "category": "url"
+        },
+        {
+          "line": 141,
+          "category": "promotion"
+        },
+        {
+          "line": 173,
+          "category": "url"
+        },
+        {
+          "line": 173,
+          "category": "promotion"
+        },
+        {
+          "line": 205,
+          "category": "url"
+        },
+        {
+          "line": 205,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/examples/pianguan.md",
+      "sha256": "fa7bb68cc9a117e0e899495a29ef9c56c29d60c51163643fae5a9f78ae0b8308",
+      "hits": [
+        {
+          "line": 40,
+          "category": "url"
+        },
+        {
+          "line": 40,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/examples/shangguan.md",
+      "sha256": "33ca5d4dbcbbeb3e4333b09960304fe19dc89bcee45a6a21cea94ad0ed121305",
+      "hits": [
+        {
+          "line": 43,
+          "category": "url"
+        },
+        {
+          "line": 43,
+          "category": "promotion"
+        }
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/ganzhi.py",
+      "sha256": "c7f6f4f01ee301d2204485640f5081c87b9c67a0a955ed86ede746636e8235fd",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        }
+      ],
+      "imports": [
+        "bidict",
+        "collections",
+        "datetime",
+        "sxtwl"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/luohou.py",
+      "sha256": "4ee544e0ba26f3c393dbfe5d86eda428918e8051b6710a2daaac6ad58bdb367e",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        },
+        {
+          "line": 4,
+          "category": "url"
+        },
+        {
+          "line": 5,
+          "category": "url"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "collections",
+        "colorama",
+        "datetime",
+        "ganzhi",
+        "lunar_python",
+        "sxtwl",
+        "time"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/shengxiao.py",
+      "sha256": "a1c72837088d09733718b7799bc6bcf2aa333a068fa9f72c7553f772afc5572f",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        },
+        {
+          "line": 21,
+          "category": "promotion"
+        },
+        {
+          "line": 33,
+          "category": "promotion"
+        }
+      ],
+      "imports": [
+        "argparse",
+        "datas"
+      ]
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/sizi.py",
+      "sha256": "ab23ea4c2d83c5060aa4994f275858be3801dc9a0f4db9d78b3282c3f4259052",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        }
+      ],
+      "imports": []
+    },
+    {
+      "path": "vendor/fortune-skill/vendor/bazi/yue.py",
+      "sha256": "421106b36c61957e7d5f92dd0b2789850aa9b9a4fe5e3f92d4b4a9ab5737eddb",
+      "hits": [
+        {
+          "line": 3,
+          "category": "promotion"
+        }
+      ],
+      "imports": []
+    },
+    {
+      "path": "vendor/tarot-skill/README.md",
+      "sha256": "32e95c65fd38233c27f387bfec86b05bbfd1b8545346c916df3923b3f5c6a693",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/SKILL.md",
+      "sha256": "3adb70b3a20295ae4f4400d21055adaf06e409d5fc30fb54afaa36743942d7d4",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/coverage/coverage.xml",
+      "sha256": "55c7ba35f5755aac3b3c544ef1774245ca31092e8a510f129acfd1099d200d9c",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/references/card-relations.md",
+      "sha256": "075ad51aab8ad30e0910e31f7b221a9ce47e108b8b0fc65cd305afc2226fe298",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/references/cards.md",
+      "sha256": "a8956eb6f2c87c3dc62622e209831a5a56b1c6600a64e0371ba8892d9151e2a7",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/references/combinations.md",
+      "sha256": "78bd335b9bfa3c02b267e926baf021c222ea9ce4dad5db9719a15add08a6bb31",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/references/spreads.md",
+      "sha256": "a65ac0f76558f58a602737a67b0ea431135a3d490f917428fa6ce279316bc585",
+      "hits": []
+    },
+    {
+      "path": "vendor/tarot-skill/scripts/draw.py",
+      "sha256": "b2fb21ab9e2b8adccd5c43ba39490e3349c5d9cf6445491f3c8073ffda8ae38d",
+      "hits": [],
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "random",
+        "time"
+      ]
+    },
+    {
+      "path": "vendor/tarot-skill/tests/test_draw.py",
+      "sha256": "5cc885c92a8d45edb0ac46a76f4dd7ee48553e674164d0d81d88752b168ee688",
+      "hits": [],
+      "imports": [
+        "importlib.util",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/.gitignore",
+      "sha256": "f76bc8cbbd3a37702a90fd30b3cd2639506fce9a5e257d1f554f863ba9eded3f",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/AGENTS.md",
+      "sha256": "87eba104b4589114286402f36566139ab07600890e43c00bb04e4c451de80222",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/LICENSE",
+      "sha256": "85ba05d3a3373cdb31d4fb1dfb517d2651825e449f2095de52de7157fb876e2a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/README.md",
+      "sha256": "b1a1a18c0c58d00f6cf32b0a382d4aaf9de66215beda12d7e0b9cafa971bba88",
+      "hits": [
+        {
+          "line": 83,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 84,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 96,
+          "category": "url"
+        },
+        {
+          "line": 145,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 294,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/ROADMAP.md",
+      "sha256": "b0fbb4b06eb7ebf080dc9720db475baebe337daa896cf7c8966db0bdec54c683",
+      "hits": [
+        {
+          "line": 46,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/SKILL.md",
+      "sha256": "12c72db84626cf713ea3051a41ae45769931d5f8f503ae846a252db7fd9fbd48",
+      "hits": [
+        {
+          "line": 93,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/agents/openai.yaml",
+      "sha256": "eea5b8467eec49169ecc54c3025f7fdec68f27e781afb89c8fc95ec2d5fea92f",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/assets/schemas/chart_input_schema.json",
+      "sha256": "844efe975f8cffef23207ef54252e72faeb49903ff29fd3243bfe0b77710de24",
+      "hits": [
+        {
+          "line": 2,
+          "category": "url"
+        },
+        {
+          "line": 4,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/assets/schemas/reading_plan_schema.json",
+      "sha256": "2768d1aa56e8eac65ffef8bd52650303437df3b006067ea4b9a7b41c868cdb9e",
+      "hits": [
+        {
+          "line": 2,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/assets/schemas/report_schema.json",
+      "sha256": "fb730bac37d96444dc7a37ca5a60026f65d8eff45f27d46ec01f5a637c9b4e47",
+      "hits": [
+        {
+          "line": 2,
+          "category": "url"
+        },
+        {
+          "line": 3,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/chart.json",
+      "sha256": "2eab6946e100b6e3622e43103cfbe34b6856ce11d5b5aa71abdfda0fca256908",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/docs/birth_to_chart_design.md",
+      "sha256": "a3b7c90a3495aa95c6252b73efe78f322104f86051375b7b3aab09773d5626de",
+      "hits": [
+        {
+          "line": 23,
+          "category": "execution"
+        },
+        {
+          "line": 41,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/docs/bundle_profile.md",
+      "sha256": "b2e4a2789fdcf4d0c01359cb6fa7ea8d8e737f82970931791a1da824e6a9d73b",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/docs/e2e_validation_plan.md",
+      "sha256": "68da7a3f2f0f6b20a79fae34afe21b8591dc53811ea42cf22382fc3c2ad6c9fd",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/docs/end_to_end.md",
+      "sha256": "25d87fa41570fe9c54e68cf1fa6ea8d1999eb81f2a5c8e09dd0c5d4a57174652",
+      "hits": [
+        {
+          "line": 44,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 45,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 209,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/docs/entry_commands.md",
+      "sha256": "2af94bd593a920303ec35d87b342c4e0c3f633f7d92e506d81bb9c2d8f10ee16",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/docs/report_format.md",
+      "sha256": "ecf8b6c390924be892b558d0cf01aca08c335fc059332cf2163d2c814e824554",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/entry_commands.py",
+      "sha256": "2fe90e1f0dd7f52beeb14404a3d1b1d624d8a2606d7c2b43ac8bdd520c65a2d4",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "argparse",
+        "json",
+        "jsonschema",
+        "pathlib",
+        "re",
+        "sys",
+        "typing"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/install.sh",
+      "sha256": "debe9dfd9b436736c9ff072561effff3223f70b4a7ac5115fd1f5fac6ab54025",
+      "hits": [
+        {
+          "line": 22,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 120,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 190,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 194,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 197,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 241,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/_reading.md",
+      "sha256": "ff202423fb61bb653caa98edb583bec35797fedf7d31da4a8efcfbc075786998",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/annual_profection.md",
+      "sha256": "c28aeb3fd9d7ada8f9b748297b02309066e15b33958e0c8569be3846832f6cf7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/electional.md",
+      "sha256": "436646c0791a435be319ce6e52b034ac57af935f48cfbbf99d15ed46fe7cf12d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/horary.md",
+      "sha256": "aa8a586fbdcef5ddb5b725ef1328fcb9152762a72f55a655ec419a38c5064b02",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/mundane.md",
+      "sha256": "f1a2e6d19a5a11bbf1c1fd69ccbdb1925c382138db05de6bec1daf6d59475f23",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/natal.md",
+      "sha256": "d67b24e851f19d08574cdd1bbf2701ce58b51ba40070167d07d6dc41eed5b74c",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/solar_return.md",
+      "sha256": "ea1814ca7e66a64d6edc258d2ac7032e23783eff377f8de1f61379d2e5e7b436",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/synastry.md",
+      "sha256": "27a4298d2053beb3fe436aa53d6725d5cef460b7ba317a73e8c5121bc7c5362f",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/prompts/entry/transit.md",
+      "sha256": "252961c9d69c71ead3aa274308d9100095d2e2fdb3d66145a82bb05708fd08db",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/quick_validate.py",
+      "sha256": "8ba625128e3f7461f480b03354066908ef37eeb915b57162d674feb4b9814e75",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "importlib.util",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_conjunction_mercury.md",
+      "sha256": "2057b4b3a17cd576f461c6455b47b5e7342d0d55cc58d95b8eaf23c45007817f",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_conjunction_moon.md",
+      "sha256": "782e916e57e4b793ffcdd3a5cbdf94ac35ab3edb5280a7eeee2c5d6915bb8714",
+      "hits": [
+        {
+          "line": 35,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_conjunction_saturn.md",
+      "sha256": "ee43a52d2bca18c2684d00dd89c5ea10e20c6fbf536c75297b13904d41042f09",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_opposition_jupiter.md",
+      "sha256": "4a3fb1aa65cab06043071b8255e1fdf0e84a39d1f57b9fe27398d80a01bd5955",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_opposition_moon.md",
+      "sha256": "ce9e560a561fd3a24c06b579128dcbd9a31f5ba93dfdbee4ac0d209d24bdc4fd",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_opposition_saturn.md",
+      "sha256": "cdb4078f63e7206f8fe3aa8001dc6f01cc8985265b0c8286c39b4dd15a79cf70",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_square_moon.md",
+      "sha256": "854365889ec9d51c4ce5f149032c2180041d3ec3b0e89a7d562bc74b0a6f9185",
+      "hits": [
+        {
+          "line": 111,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mars_square_saturn.md",
+      "sha256": "e817bb3b1206d944449a4733ff8c264a0e00b1f5b201a3d056ccb683d066ec00",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mercury_conjunction_jupiter.md",
+      "sha256": "2166da0d44cde2b5730c2f9bbbaf589a95da4b98744fd2225867ef91f65be3f7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mercury_opposition_jupiter.md",
+      "sha256": "df966be5693c5cb54a0b4e287a6bbf79509b8fcf861ab692610184cf918a1777",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mercury_square_jupiter.md",
+      "sha256": "ffa057faeb12e154a66f4992174daf25fb2c52e6ee9e02d155d96d65465dc9a1",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mercury_trine_jupiter.md",
+      "sha256": "83558b90e3e5a2a757c746491e840ac6e8cea67d8c6cff70bca34025f1e34f68",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/mercury_trine_saturn.md",
+      "sha256": "d368aac4f3049faf23cae292f8a76076ade21ca86c4722561ab660f23d588eaf",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/moon_conjunction_saturn.md",
+      "sha256": "a5a867265ade7b2fb7c8866b80f29c0b7c9a6cf6b52a8f847973390f3c20fc15",
+      "hits": [
+        {
+          "line": 51,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/moon_opposition_saturn.md",
+      "sha256": "9151bfbfd7daec40df4737cde36fa0ee75586e0e270aeccf51383843c5e04844",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/moon_square_saturn.md",
+      "sha256": "94ef21482eb02abeed7b33b324abfa0bd834e1c347af60057698d6269a4b8c5e",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/sun_conjunction_moon.md",
+      "sha256": "b34a864cc38b99e11d839d84734ce6b1267229a7ebba274d2a5c0e7b67c87ae8",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/sun_opposition_moon.md",
+      "sha256": "fac58e897505a447557c99a1da1413c85e7ff27e7445612d5857b87a0557f3f5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/sun_square_moon.md",
+      "sha256": "71d44ec959931dea55d0e5bde94aa9f5e86945c4167998a77c6553639696ec98",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/sun_square_saturn.md",
+      "sha256": "bb50cc137ad53095a06972ea3b7e760f1c679d17357d74c6c3f05a21e290d658",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_conjunction_mars.md",
+      "sha256": "359faeaca2b89bbe8e2cabae6fba16013c1712af7f4078526ed4f632c75c2914",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_conjunction_saturn.md",
+      "sha256": "c43d1e17fbcf0c2fbe2e4fcaee7460a4c40d15632c1ffc65afc6d3fcd5f6f31b",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_opposition_mars.md",
+      "sha256": "54309cf95122adaf96e211498c945083a18aa22ce680179f7677aabf9c065402",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_opposition_saturn.md",
+      "sha256": "6916b6e1f145d62c3d6f666725c8c4ed3f6cd1b449dc3ddd9f05e094395a9711",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_square_mars.md",
+      "sha256": "a2d63cd2dbdc7b39d194fa008ea1fe5ad5c6259060bfb71b4b0c728193233a80",
+      "hits": [
+        {
+          "line": 48,
+          "category": "network"
+        },
+        {
+          "line": 77,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/by_planet_pair/venus_square_saturn.md",
+      "sha256": "987c15aeb12c58e44dda6bff14f3a6b43b157b4d1df6c870df39b8566c9921b0",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/conjunction.md",
+      "sha256": "62b360c6d6aa6a06af50de84b4644d08fee9d18336e701d18fa7b90a42846c78",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/opposition.md",
+      "sha256": "d05d8f94d105583c1a8c3f7db03fb25662fa565a4971b20009130ee2b20f2f10",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/sextile.md",
+      "sha256": "d075361131b8afc72e81b1dd5e77748facc59d982a6c63478a46397935844701",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/square.md",
+      "sha256": "67a5f40e394d78776095b5d72849716e47396fc7ee81bb848adb0c2cbeabd077",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/aspects/trine.md",
+      "sha256": "0b01d98994b970e11ecd3c6ba8a5ffb38ebd26af95431d57276aced2f8fa0dab",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/classical_doctrine_notes.md",
+      "sha256": "9ce1515828f4b84563a00860d8d45da889423d89dca0310e566b755af0e592fe",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/anti_patterns.md",
+      "sha256": "ed39065031015088e23d20e81583dfa23b8acbeb6b53cc2747ef28577c2a8361",
+      "hits": [
+        {
+          "line": 103,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/aspect_precision.md",
+      "sha256": "80baeca5d50b76f906a56a11b57c9e6096695f327175279626854cef057e85b5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/birth_time_uncertainty.md",
+      "sha256": "42a37a0b81f3a6f5a5b4cd0001eb10ac94f4901ee4da7e91d54a0f762b2bba4e",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/ethics_and_scope.md",
+      "sha256": "e37d6238b0c0f3f4474b20c369762811e8237a2f4f88a575ee29e6c25a5e7048",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/interpretive_principles.md",
+      "sha256": "ae89726dcc86f5657cfe3e2d9eba9c6af947a77a1d12578654217d9fb8579250",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/foundations/synthesis_rules.md",
+      "sha256": "7d2755b03163482c45569af3c050f2599842fb7b7c6c6c71ce2eb3455dbb7fe8",
+      "hits": [
+        {
+          "line": 75,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/10th.md",
+      "sha256": "abd21b4dc93294d0250acb8a60f8a13467f93a1825da5251b6d6d0d6e7c45942",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/11th.md",
+      "sha256": "cd8892349f912a68e55238d364741e169dbbf1c5acdf5d19f490345cdb79ddd7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/12th.md",
+      "sha256": "316a7562a84a8c1bcda675bc29143e5d2b82b1f565ec729956a2a5232e570832",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/1st.md",
+      "sha256": "f4ed9912c871bdc1eacde9b8f289d4ec7820e8ef203de1588bb267fd40a032fc",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/2nd.md",
+      "sha256": "90a0e9878a8393a66d8cc5e0ad686d142ea9154e11ea684ae2f8978fa0f73bdd",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/3rd.md",
+      "sha256": "f564e466428f846e3e0007ad7bbb9fbf6da9cc5f92c89b921daca0bcaff34a97",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/4th.md",
+      "sha256": "2895841fce91133cb4f4920db0af4551d835bfc18aa66f9914eb06caff1ffaf8",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/5th.md",
+      "sha256": "49a567cbff4ba1e33b21019333a6a4e3a9157ef8b65cec7f794c172c4b4a0734",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/6th.md",
+      "sha256": "e82eddd494a4808308569b4487a868ca63e5a45937b6e8c5c998444cde3634b7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/7th.md",
+      "sha256": "431ce2c7a79ddc4d18334e259663bac8753e46410e357c4beab3bc7658390c9d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/8th.md",
+      "sha256": "082c8d45997e8f6e647d5bdc8de820dac7f8f731cc9482994d17cbcb705af005",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/houses/9th.md",
+      "sha256": "e480c8b789fd96690040c331b62e411d5b9943492783f647aa1f5186fbf8d213",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/modern_language_notes.md",
+      "sha256": "529e6af0f5fbc3bd8c6a20a21869c15bc3fcc5e2aea81f387d7cc708706e1aae",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/angularity.md",
+      "sha256": "86685ccedbe9b3f2fdd122c301d45b569320212bcc42f6f9a842026d1e7627fc",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/cazimi.md",
+      "sha256": "8857fb7a149acca24e97925bdfe175436de7f034927d775a2bd8f82cc64ba3d6",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/combustion.md",
+      "sha256": "b474001dd3673da67d230fb984ca389689ad80b27fd7b577413448c32d948391",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/detriment.md",
+      "sha256": "097762ab2f20056e0b4b194fe5aac943d01705bc5061c3cfecd7e5cb7c33d205",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/domicile.md",
+      "sha256": "e7fabc7e9f2dc6e59b4df5af088f7a9f43d68134507a6e5835fb2db4f517d736",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/exaltation.md",
+      "sha256": "8e887d4566df6ea9a890acedfad8025ffe4d66ad28266a66877cc4a4c2fe9cb9",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/face.md",
+      "sha256": "1eb5b3a71d59376ef515937bf384e5bf083e6819ceff3dcc14031e36823b774c",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/fall.md",
+      "sha256": "4e13f893600ac7aacab765537303e9a606881d6c4d32b74d307fb8eb9171a0a7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/retrograde.md",
+      "sha256": "c4d8c1e8835f9c3cd7e7cf0e7b6e691fa930a62702234a3d6257fbf7e83c8eb5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/sect.md",
+      "sha256": "22f542427a4cc22639486d63026143eb73b13dfacd378e401eca6780a6ceed76",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/term.md",
+      "sha256": "0661972e549325973ad2d5487bee5eda83a784f528c8b13b34343bc0d81f736b",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/triplicity.md",
+      "sha256": "0d019aeeb5738a26407aff771d9b1b72f169c150fd0e1c5158376e97fa72dd66",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_condition/under_beams.md",
+      "sha256": "0f25fdcf84eb6c52f0634e05e98b2cb0e57a20f93a7a9ffcd0d81469d29aeb24",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_in_house/mercury_10th.md",
+      "sha256": "432bb699d91dd893a3a5dcf0340a917584597d61742ea4005cd43d0a496996d2",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_in_house/saturn_10th.md",
+      "sha256": "c6372b83fe222849b1621f58b3eb625186d7f825d6e48927fcb32aff30d29c1a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_in_sign/mars_cancer.md",
+      "sha256": "502e822ebe621ea41a193d7e3def47bb2e2dd5b2cfb64cb9a461155660cae5be",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_in_sign/mars_virgo.md",
+      "sha256": "a5866fddf4258282d5f98ef7d3f31348faf28dee470d6b8760a2897fb5d8360d",
+      "hits": [
+        {
+          "line": 56,
+          "category": "network"
+        },
+        {
+          "line": 90,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/placements/planet_in_sign/mercury_gemini.md",
+      "sha256": "4a44b80d530789ed329002e99b03300aeb50249e8f0d8ec089a4d4953588f5d7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/jupiter.md",
+      "sha256": "93ae07fc8b31218d0fa9c6bfbc97b272e586ccec12b9b5ce5605f7bcf0c709d2",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/mars.md",
+      "sha256": "3ec0b48454da6c7eb7f5b62b1f7f7d33501e9759b13f002ea9b48e582aebd10e",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/mercury.md",
+      "sha256": "3961525fb47ac019fd6b8eb9671f434b86d52043bb28320c0cdb15a5ff2a28f5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/moon.md",
+      "sha256": "0e6ee2aee15bb9c832a5aa83942b1d11cb9ecdb7b816b7ac0038f364c0b7059c",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/neptune.md",
+      "sha256": "d8a04172115f34447dae4e199e4d3219f96da900dd97bc23a9bb591e29b1e4c5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/pluto.md",
+      "sha256": "e9af0363299f2b2e0fab6dbbd6fd18a20f0aaeb8fc59ed8fbf97f3726644c348",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/saturn.md",
+      "sha256": "c7f8a8db48ac902acee9666256a75a44ae5568c0254c3856e8c93760dd3607a1",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/sun.md",
+      "sha256": "a9b3207729f80369f67121bf3381bea68d7464e7d400e69394b8c085fc2ee657",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/uranus.md",
+      "sha256": "bf60322abb0a82865f3629c2040cdb211aff7f5b99ddd0cdf7393d1f7bf6004c",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/planets/venus.md",
+      "sha256": "04ab3ca65111bee6a7b44e93a09de83ffe73be60f31947ed3a114daa25c9623a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/annual_profection.md",
+      "sha256": "13b2d5feb425a1e45bd3e69a6a17ec5e9650f21fc8b3b532c9ae37eee6e40fd9",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/electional.md",
+      "sha256": "291446403e0f5ff603e0c09575e3e545f3599cf5de48d66b40858d8c13d0f99f",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/horary.md",
+      "sha256": "36358c5f6f7032b5c79a90f9650e35c068cceced2d3f4b42f277d5103e7ca187",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/mundane.md",
+      "sha256": "78b505b0378a193981c4988123531926040b126dab8e2f56be27a1887edd61b4",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/mundane_examples.md",
+      "sha256": "9578e763c3eae715a6aa793ef9890dfd7ac55cabbb9731e37c8d1b137b7e4b03",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/natal.md",
+      "sha256": "1e429f1b89bd6e5a72f655cb19ca208cc1ee767d59bed0eba7522b62e3f577d0",
+      "hits": [
+        {
+          "line": 84,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/solar_return.md",
+      "sha256": "dab17d13d4757f835bf19b9f5ac299f20a3bb2cfc1d8463acc87ecabf5d770f7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/synastry.md",
+      "sha256": "ebc3f0c2e1eb85d767ec680765df4fed0c414796ed85d0a27ec78c7dfae95ff2",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/synastry_examples.md",
+      "sha256": "511aecfe2c78755545ee423751327b09173bec3343004d7db4f5372b28f8a513",
+      "hits": [
+        {
+          "line": 121,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/transit.md",
+      "sha256": "0e7e0b89ce27dcdef4eaf897010524b43c82e689ef148a966aac1fefb1830fac",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reading_types/transit_examples.md",
+      "sha256": "028f8d7e56d5096d0e3bc50b6799344811ae84e321ea54aead790fb2561ffc43",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/reference_gap_matrix.md",
+      "sha256": "19a868fe8bd64f8fe2f867bf9ef467c9e1a9efcc8eea68fee9aae5b0c0de77b4",
+      "hits": [
+        {
+          "line": 281,
+          "category": "network"
+        },
+        {
+          "line": 470,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/resource_index.md",
+      "sha256": "d77cdf0a0bffe390cd13ca079aee0d8f615c2f1ab36e386efbd3366219a815a7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/jupiter.md",
+      "sha256": "30e8ae88983ce86c0bfb3b5ba8df02c2d80e771bc46e28adfe9564fe8a52ea5a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/mars.md",
+      "sha256": "96bebad6326f2039fb77eb9c9809db245677cb1f95af61c90e2ace0fc2eb72a9",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/mercury.md",
+      "sha256": "2b8bc1770239862eb9e3bd95525d76270067a877e2657b0b2eaa73430a58de72",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/moon.md",
+      "sha256": "d89adc3ae63a4249126f5283b2d161672333ae9564ccd1476dd50488ef42f2eb",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/saturn.md",
+      "sha256": "67926391ac6b4c96680278f7bc18655afe8e0c4e97c313f7957e21c16f1af936",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/sun.md",
+      "sha256": "b3494b0a2b2cc6900bf0aca1b3ca998165c64419bc925efdea1244cb9027a32d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/rulerships/venus.md",
+      "sha256": "b3d9b67b6c16f63bdd6b573eb80340ae9fa9fccd6c35f639a89b105af9065498",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/aquarius.md",
+      "sha256": "ced8f2e4483e4480ffcd9869c0f89b38cc3ed7e539977fac7a5c05ccd1895e12",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/aries.md",
+      "sha256": "8d7723c59d67ab902d4513d8fa4e9d51ece3f53fe3f630ed08b77076b1dcfdf4",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/cancer.md",
+      "sha256": "048af89d8e7e874b6a22ac39b0f185200b4c3e29b78d4a069667e3ba19c10d99",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/capricorn.md",
+      "sha256": "d9bc292ee9256f91dd90dead464e53750f90b3c6f6111bc5f35a9efb8ed6e66a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/gemini.md",
+      "sha256": "5f56ab82454fc591061cb9b71515bfb9c9f2be5af1bcc6607db22b43199ac0d2",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/leo.md",
+      "sha256": "90fbacc83b714e43218176282a6c6e6d2cc948c3a168b3fb7474b5a85b5400e7",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/libra.md",
+      "sha256": "1a33d90f7c86f56883b4ec84e533f21012f460ea40bbd1daa757f60adbd6212e",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/pisces.md",
+      "sha256": "46f8c3081986085cee781c94c1fdddd0f0ea3dd90fe747196b5ab58e39afd274",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/sagittarius.md",
+      "sha256": "2748408d8119532d291644d3f51ae60fe8ac4fb862ceb1f723bb71c3e3e99c6b",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/scorpio.md",
+      "sha256": "5b5d0c89f808167cce5eb981937b62e909e16538d240c0352ca955b88ab9ca7b",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/taurus.md",
+      "sha256": "55fb2c1f665914064b4ecf4e74a356b6159e9abbbea1d9f63fd2b83d3d8905fe",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/signs/virgo.md",
+      "sha256": "b8fe0edd9d81c739e3c5d2ba3ab4b4c1d69bf68f534678d2668892e86c4847ed",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/source_canon_and_rights_ledger.md",
+      "sha256": "f34f1b8eb53300a794ced117378792ef9b822afe397c56c397d8e995094688ed",
+      "hits": [
+        {
+          "line": 45,
+          "category": "url"
+        },
+        {
+          "line": 46,
+          "category": "url"
+        },
+        {
+          "line": 57,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/conflict.md",
+      "sha256": "521b4868f3d83559e5bddb300bb159cef90074a583d1454788d96bed0fbb09d4",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/consulting_advisory_vocation.md",
+      "sha256": "6b717770d1c12cd18250110de9b7aaf704d7b61fe822e643b259f9b1e7a96680",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/creative_work.md",
+      "sha256": "5cb748bb7ec791d6681da76c733bf60cf0f10eca94d8be443e7d38e99614ee0e",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/health_routines.md",
+      "sha256": "f443f7ee4bc2461e76acd68844f4d057e163c9ebc88297487269a090c4272e48",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/home.md",
+      "sha256": "aa90fc604fb5e68a84bf55c842001b7f820e4d90db7fdd6db794b0b0d9e317bb",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/mundane_conflict.md",
+      "sha256": "3c440b336179e58c24e5e86f8c72cc1d2caa5b91386672d90892ed09c2c99fa0",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/mundane_governance.md",
+      "sha256": "99249b884f75cfa6dfc5c03919df61265ef42eef41420e5b7515484bb7e8008d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/mundane_markets.md",
+      "sha256": "4ce49467704c7f8c37cc2e650edbd7da2eaa493f6e26530062f711237e7bb8f3",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/professional_collaboration.md",
+      "sha256": "749fc3a9ba8313e53a4dab10f76724a4ce89ec9e13e701a505fc71f39ba8492d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/relationships.md",
+      "sha256": "0aad68a9182b8d89cdf12aecc5f8077ed4329d020fb2a342d23eaa95cf780e36",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/resources.md",
+      "sha256": "a313a109bcf53628e0388815a86ec0e524ccd5368a902e1151fb7c8cf5a5b2b6",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/spirituality.md",
+      "sha256": "78ab67edea760d7020b57a17c389d45abbc93ba8d4a4a857c48b33dc09734b22",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/strengths.md",
+      "sha256": "ef378834a6eb03f0b1e34cdbb4c571950f0a09f537b5f62b6932851dd654fac5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/timing.md",
+      "sha256": "4b9f2da0352fc15f7e4bb0793e5024a08f569cdf23f1317b9d4b51eee1e74638",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/synthesis_patterns/vocation.md",
+      "sha256": "4a3ead59f2e35f22c2ae80cf434db8b2a644c83ba01ff161e0e673bab2451400",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/templates/interpretation_module_template.md",
+      "sha256": "f766914767e994eaed0c702e2b0291f991a71ea1b56a335461bf61d75de72f89",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/templates/report_template.md",
+      "sha256": "7e495fbc2f11c3564414474cade4c71b782cf4c8c1356077433cf755c4c42967",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/templates/rulership_module_template.md",
+      "sha256": "240e68095288362a9995e7885d834c2f45ba6c3816ec9c0c3f73e3ebdbc8ba67",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/classical.md",
+      "sha256": "12d99221df8fe50263ade47e1db85488cca8902073d646d7d10453e6b35a7f81",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/classical/bonification_maltreatment.md",
+      "sha256": "9c32aa4ef87fba34ca68f8e98462fe22a486b64c6929f70a0a2d266fffdbbe6d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/classical/dignities.md",
+      "sha256": "4ca45b073d0c7ca2d9fc4670f89d674ff3c6e7ed5ab62365a3276652974c28f4",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/classical/sect.md",
+      "sha256": "50f05db99425f1504679777aab611479e318b55bacfcb4f39fa6e374b3c54cd9",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/modern.md",
+      "sha256": "2a8512c808bd4ce09c2ad53599a0a5a0957db4d139906eaabf54cf4cbb1a9729",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/modern/archetypal_language.md",
+      "sha256": "c20e27b7ae9b35106d32d110a2785e75f74664647d9b3f6ba9f7461f46ccb668",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/modern/outer_planets.md",
+      "sha256": "78d2df38569435a888a54408955d41548a4e9f0e0ab9519d025c581dfce30eec",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/references/traditions/modern/psychological_framing.md",
+      "sha256": "a92df2abce70100deade4a6eb9055e49dda99bce73bb1133f62c8f5f1b9e2dc9",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/chart_diagram_test.py",
+      "sha256": "463def62cd842b70c830eb6b5323b99dc48f42598aa04ed96d9b2741cc2e6a64",
+      "hits": [
+        {
+          "line": 14,
+          "category": "execution"
+        },
+        {
+          "line": 37,
+          "category": "execution"
+        },
+        {
+          "line": 38,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/end_to_end_test.py",
+      "sha256": "911821be1b9bc04a5330817c1e50c47123c63c0bc51b219d9b21348bc821d0c4",
+      "hits": [
+        {
+          "line": 38,
+          "category": "execution"
+        },
+        {
+          "line": 78,
+          "category": "execution"
+        },
+        {
+          "line": 79,
+          "category": "execution"
+        },
+        {
+          "line": 85,
+          "category": "execution"
+        },
+        {
+          "line": 86,
+          "category": "execution"
+        },
+        {
+          "line": 93,
+          "category": "execution"
+        },
+        {
+          "line": 100,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/report_test.py",
+      "sha256": "a3630bc6182aef77c07657ace159ed7b8644627da0858ce2685d972f2540cdbe",
+      "hits": [
+        {
+          "line": 35,
+          "category": "execution"
+        },
+        {
+          "line": 64,
+          "category": "execution"
+        },
+        {
+          "line": 65,
+          "category": "execution"
+        },
+        {
+          "line": 72,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/sample_natal.json",
+      "sha256": "ebd58da177914cfd2ca8da40bee20d51142f401e981112f5cf4e15f04357d4c3",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/sample_synastry.json",
+      "sha256": "a644fdc0357f5dbbbebc8c1abd72bb579e7fb0409dea7416c964afb65e0032c4",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/entry/smoke_test.py",
+      "sha256": "f19df34a4b7246ca3ef921815628af4a2e0497b770b2fc80d2148be3c2ae3c32",
+      "hits": [
+        {
+          "line": 31,
+          "category": "execution"
+        },
+        {
+          "line": 54,
+          "category": "execution"
+        },
+        {
+          "line": 55,
+          "category": "execution"
+        },
+        {
+          "line": 219,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "entry_commands",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "yaml"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/README.md",
+      "sha256": "1cac576c9bb763cc4a486a257c67a98f42358241a3c51455e300acfdcfefc116",
+      "hits": [
+        {
+          "line": 145,
+          "category": "agent_or_install"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/benchmark_summary.py",
+      "sha256": "c4a1125fef53a960a338ae9e6bef9a08d27b4a1219eaf21545473a80a2135888",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "argparse",
+        "collections",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "re"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/forward_test_findings_td-06b45e.md",
+      "sha256": "e5da87e67accc1dc80b9e2aad11740c21c6a9738f337dc7011dd853ba6b17b9a",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/forward_test_findings_td-2a1b24.md",
+      "sha256": "b4351f4412f54ed5e680fe20512e6d4e4998b13814978415f1102396b6b6790d",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/forward_test_findings_td-846f9a.md",
+      "sha256": "92cd6bfebaa04c6af4b1592d4730a15457c91a2d1827b71e5028b18436d570a0",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/forward_test_findings_td-e68ad8.md",
+      "sha256": "dd51cbe14c0aae925a157696e7d41eb23a3465b291adacac2f83609058ce7df5",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/run_blind_forward_test.py",
+      "sha256": "2f5d12ec9afcd8fed5a308ef560f4e05cbfafe3b68efc1f83110e73df9bd09bd",
+      "hits": [
+        {
+          "line": 57,
+          "category": "execution"
+        },
+        {
+          "line": 191,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 218,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 230,
+          "category": "execution"
+        },
+        {
+          "line": 235,
+          "category": "execution"
+        },
+        {
+          "line": 306,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 307,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 330,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 373,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 399,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 405,
+          "category": "execution"
+        },
+        {
+          "line": 406,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 407,
+          "category": "execution"
+        },
+        {
+          "line": 411,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 414,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 423,
+          "category": "agent_or_install"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "shutil",
+        "subprocess",
+        "sys",
+        "tempfile"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/forward_testing/structured_reading_prompts.md",
+      "sha256": "66a2bc775bc53f592c0616bf5b4cb83b4412e316400bcc85bae9645d312093df",
+      "hits": [
+        {
+          "line": 4,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/run_validation_matrix.py",
+      "sha256": "88314937e1fa50a513ecb69e9e99ec6f29c1d72afb96ee9adaa5f9381d10eae0",
+      "hits": [
+        {
+          "line": 29,
+          "category": "execution"
+        },
+        {
+          "line": 46,
+          "category": "execution"
+        },
+        {
+          "line": 101,
+          "category": "execution"
+        },
+        {
+          "line": 157,
+          "category": "execution"
+        },
+        {
+          "line": 160,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "dataclasses",
+        "pathlib",
+        "shutil",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/structure/gap_matrix_drift.py",
+      "sha256": "6a1f01d9f0cdbbd5f3abeed9259b9e3ed1da40b5ae540bdcb5f839c5d28dcd31",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "re",
+        "sys",
+        "typing"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/structure/schema_and_agents_parse.py",
+      "sha256": "9bdf64a6632cb0ed087a82aba3f2655faa46da3b0c8bba0fcabc8037218fe97c",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "json",
+        "jsonschema",
+        "pathlib",
+        "sys",
+        "yaml"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/structure/skills_ref_validate.py",
+      "sha256": "e9e186576e2f3f43b13678fe0bceb80fb86de4e65417aa56d6a961745081445d",
+      "hits": [
+        {
+          "line": 14,
+          "category": "execution"
+        },
+        {
+          "line": 35,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "os",
+        "pathlib",
+        "shutil",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/structure/source_notes_pointers.py",
+      "sha256": "22f05080d46a59f8017af5e804f04bf0ce3a84fcaec71b917cacf97cce7a4d69",
+      "hits": [],
+      "imports": [
+        "__future__",
+        "pathlib",
+        "re",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/trigger/README.md",
+      "sha256": "5c46266b3fde841890333a0c704759a9d21b0a11e766e8f9ae05d4a1178809d7",
+      "hits": [
+        {
+          "line": 4,
+          "category": "network"
+        },
+        {
+          "line": 8,
+          "category": "network"
+        },
+        {
+          "line": 11,
+          "category": "network"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/trigger/run_trigger_eval.py",
+      "sha256": "1e289c23722dc5b3f126e230ccf9ace88f890b79aa94fc0d28b20094bbff59bd",
+      "hits": [
+        {
+          "line": 162,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "argparse",
+        "collections",
+        "json",
+        "pathlib",
+        "sys",
+        "typing"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tests/trigger/trigger_queries.json",
+      "sha256": "e13139eb66072e0e53d82f3af7aeedb94d2d3ea4f41f1b9975f250bb839fef45",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tools/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "hits": [
+        {
+          "line": 4,
+          "category": "url"
+        },
+        {
+          "line": 646,
+          "category": "url"
+        },
+        {
+          "line": 661,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/NOTICE.md",
+      "sha256": "0e467f3479a7a6d6a1e58a93c86489c96d15171c2509585e5c281823c608340b",
+      "hits": [
+        {
+          "line": 17,
+          "category": "url"
+        },
+        {
+          "line": 33,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/README.md",
+      "sha256": "9afcbd366fef8b3f6fa640e74d5b6abc6b45edff4875346dc01cec9b9d89eafc",
+      "hits": [
+        {
+          "line": 26,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 27,
+          "category": "agent_or_install"
+        },
+        {
+          "line": 204,
+          "category": "url"
+        }
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/birth_to_chart.py",
+      "sha256": "461c43b0b1d14237baf9c2cdd2da42ba1746f5b0a1bc3fb9c84acabe2303d8da",
+      "hits": [
+        {
+          "line": 1387,
+          "category": "agent_or_install"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "jsonschema",
+        "math",
+        "os",
+        "pathlib",
+        "re",
+        "swisseph",
+        "sys",
+        "zoneinfo"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/chart_diagram.py",
+      "sha256": "91fb48f4c36cb38f551136ff63f1032441d1e2ab4429504065635e450f926350",
+      "hits": [
+        {
+          "line": 360,
+          "category": "url"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "argparse",
+        "html",
+        "json",
+        "math",
+        "pathlib",
+        "sys",
+        "typing"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/dignity_smoke_test.py",
+      "sha256": "96601af4eed079fc54cf8e28c4ca3d8dc0b8b94dbe72b22a143124e92e2e02b3",
+      "hits": [
+        {
+          "line": 44,
+          "category": "execution"
+        },
+        {
+          "line": 113,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "birth_to_chart",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/requirements-dev.txt",
+      "sha256": "260f181c6fdc7780cb93ecba667a3c04d86c4788ea163a70840cbeca57355881",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tools/requirements.txt",
+      "sha256": "08c3ad6677eb4fca350b77ce7abd38fbaa765e2a84729a2eeade5265d9c6d09c",
+      "hits": []
+    },
+    {
+      "path": "vendor/astrology-skill/tools/smoke_test.py",
+      "sha256": "5fce9d1f85f746733c0444d9f9674787e3211e31c4a34a6ecb90e42cce620d3e",
+      "hits": [
+        {
+          "line": 36,
+          "category": "execution"
+        },
+        {
+          "line": 143,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "math",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/timing_smoke_test.py",
+      "sha256": "dca25efd4bf71a5328fc2cabcb290825f41b6e073e4cac5b2847d4fec176e1a2",
+      "hits": [
+        {
+          "line": 41,
+          "category": "execution"
+        },
+        {
+          "line": 76,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "vendor/astrology-skill/tools/tz_smoke_test.py",
+      "sha256": "bfa24dfda80147dc3b34c9862844295d4d9b4a91ecad51b70f1b485b925d255b",
+      "hits": [
+        {
+          "line": 46,
+          "category": "execution"
+        },
+        {
+          "line": 83,
+          "category": "execution"
+        },
+        {
+          "line": 86,
+          "category": "execution"
+        },
+        {
+          "line": 99,
+          "category": "execution"
+        },
+        {
+          "line": 100,
+          "category": "execution"
+        },
+        {
+          "line": 104,
+          "category": "execution"
+        },
+        {
+          "line": 106,
+          "category": "execution"
+        }
+      ],
+      "imports": [
+        "__future__",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "tempfile",
+        "zoneinfo"
+      ]
+    }
+  ]
+}

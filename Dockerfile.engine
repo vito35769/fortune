@@ -1,0 +1,11 @@
+FROM node:24-bookworm-slim AS node
+FROM python:3.11-bookworm
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/npm
+WORKDIR /app
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm && node --version && npm --version && mkdir vendor .venv-astro && chown 1000:1000 vendor .venv-astro
+COPY install.sh requirements-astrology.txt sources.lock.json VERSION ./
+COPY scripts/audit.py scripts/fetch_sources.py scripts/run.py scripts/engine-init.sh ./scripts/
+ENV HOME=/tmp PYTHONDONTWRITEBYTECODE=1 PIP_DISABLE_PIP_VERSION_CHECK=1
+USER 1000:1000
+CMD ["sleep", "infinity"]

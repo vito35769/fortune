@@ -1,0 +1,77 @@
+name: Fortune
+on:
+  pull_request:
+  push:
+    branches: ['**']
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python3 scripts/privacy_check.py
+      - run: docker compose --env-file env.example config --quiet
+      - run: ./install.sh --all
+      - run: ./start.sh check
+
+  image:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Resolve version
+        run: |
+          version="v$(cat VERSION)"
+          [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          if [[ "$GITHUB_REF_TYPE" == tag && "$GITHUB_REF_NAME" != "$version" ]]; then
+            echo "Release tag must match $version" >&2
+            exit 1
+          fi
+          echo "FORTUNE_IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/fortune" >> "$GITHUB_ENV"
+          echo "FORTUNE_VERSION=$version" >> "$GITHUB_ENV"
+      - name: Build dashboard and calculator
+        run: |
+          docker build -f Dockerfile.engine --tag "$FORTUNE_IMAGE-engine:$FORTUNE_VERSION" .
+          docker build --tag "$FORTUNE_IMAGE:$FORTUNE_VERSION" .
+      - name: Test dashboard without personal data
+        run: |
+          export FORTUNE_UID=$(id -u) FORTUNE_GID=$(id -g)
+          mkdir -m 700 reports
+          trap 'docker compose down' EXIT
+          docker compose up -d --no-build --pull never --wait --wait-timeout 600
+          docker compose exec -T engine python scripts/run.py tarot --spread single --seed 42
+          for chart in bazi ziwei; do
+            docker compose exec -T engine python scripts/run.py "$chart" --solar 1990-05-15 --hour 15 --gender male --birthplace 台北 > /dev/null
+          done
+          docker compose exec -T engine python scripts/run.py astrology --date 1990-05-15 --time 15:30 --tz Asia/Taipei --lat 25.033 --lon 121.5654 > /dev/null
+          docker compose run --rm --no-deps --entrypoint bash engine scripts/engine-init.sh
+          curl -fsS http://127.0.0.1:8787/healthz
+          curl -fsS http://127.0.0.1:8787/ > /dev/null
+          curl -fsS http://127.0.0.1:8787/api/reports
+      - name: Publish version to GHCR
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "$FORTUNE_IMAGE-engine:$FORTUNE_VERSION"
+          docker push "$FORTUNE_IMAGE:$FORTUNE_VERSION"
